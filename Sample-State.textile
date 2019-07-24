@@ -1,0 +1,73 @@
+<pre><code>
+const state = {
+    entities: {
+        routes: {
+            1: {
+                id: 1,
+                map: 'Uptown',
+                activity: 'Walk',
+                description: 'left foot right foot...',
+                directions: [
+                    1, 2, 3, 4
+                ],
+                bookmarks: [
+                    1, 4, 18, 78
+                ],
+                sentToPhone: false,
+                distance: 374.623,
+                climb: 20074,
+                creatorId: 3973,
+                comments: [
+                    3782, 2937, 3, 394
+                ],
+                startElevation: -284882,
+                maxElevation: 398743,
+                beginsIn: 'the pits'
+            },
+        },
+        workouts: {
+            1: {
+                id: 1,
+                name: 'Rasengan Training',
+                date: new Date().getDate(),
+                gearUsed: [
+                    'fitbit',
+                ],
+                description: 'after only a week of training with the frog sage ive master a new technique',
+                activity: 'sitting under a waterfall',
+                sharedToFacebook: false,
+                sharedToTwitter: false,
+                userId: 3973,
+            },
+        },
+        comments: {
+            29872: {
+                id: 29872,
+                body: 'whoa bro',
+                authorId: 394,
+            }
+        }
+    },
+    ui: {
+        routeLoading: true,
+        workoutLoading: false,
+        profilePicLoading: true,
+        gpsLoading:true,
+    },
+    errors: {
+        auth: [
+            'access denied',
+            'cops are in route',
+        ],
+        route_creation: [
+            "that's not a real place",
+        ],
+        workout_creation: [
+            'way too epic my guy',
+        ],
+    },
+    session: {
+        current_user_id: 999998,
+    }
+}
+</code></pre>
