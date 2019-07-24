@@ -1,4 +1,4 @@
-Track My Trek, a Map My Run clone, is a socially oriented fitness tracking app. Users may create and share treks and workouts that can be commented on by all users, and cheered on by friends. 
+Track My Trek, a Map My Run clone, is a socially oriented fitness tracking app. Users may create and share treks that can be commented on by all users, and cheered on by friends. 
 
 #### 1. Hosting on Heroku: 29 Jul 2019
 
@@ -15,7 +15,6 @@ Track My Trek, a Map My Run clone, is a socially oriented fitness tracking app. 
 
 #### 4. Workout: TBA
 * Authenticated users can create Workouts
-* Authenticated users can comment on Workouts
 * Workouts will be visible to both authenticated and non-authenticated users, unless marked private
 * Authenticated users may edit their own Workouts
 
