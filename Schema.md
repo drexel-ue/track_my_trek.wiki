@@ -10,6 +10,10 @@
 | session_token   |   string  | not null, indexed, unique      |
 | created_at      |  datetime | not null                       |
 | updated_at      |  datetime | not null                       |
+* index on `id`
+* index on `username`
+* index on `email`
+* index on `session_token`
 
 #### **`treks`**
 | Column Name     | Data Type | Details                        |
