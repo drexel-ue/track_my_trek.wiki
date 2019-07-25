@@ -30,6 +30,11 @@
 | max_elevation   |  integer  | not null                       |
 | created_at      |  datetime | not null                       |
 | updated_at      |  datetime | not null                       |
+* index on `id`
+* index on `map_name`
+* index on `activity`
+* index on `date`
+* index on `user_id` (references `user`)
 
 #### **`workouts`**
 | Column Name        | Data Type | Details                        |
