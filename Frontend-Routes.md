@@ -44,6 +44,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `FriendFindForm`
 * `/friends/invite`
   * `FriendInviteOptions`
+* `/profile/:userId`
+  * `UserIndex`
 * `/account/settings`
   * `EmailPasswordUpdateForm`
 * `/account/my_profile`
