@@ -25,7 +25,7 @@
 | date            |  datetime | not null, indexed              |
 | sent_to_phone   |  boolean  | not null                       |
 | distance        |  integer  | not null                       |
-| user_id         |  integer  | not null                       |
+| user_id         |  integer  | not null, indexed              |
 | start_elevation |  integer  | not null                       |
 | max_elevation   |  integer  | not null                       |
 | created_at      |  datetime | not null                       |
@@ -44,11 +44,14 @@
 | date               |  datetime | not null, indexed              |
 | description        |    text   |                                |
 | activity           |   string  | not null                       |
-| user_id            |  integer  | not null                       |
+| user_id            |  integer  | not null, indexed              |
 | shared_to_twitter  |  boolean  | not null                       |
 | shared_to_facebook |  boolean  | not null                       |
 | created_at         |  datetime | not null                       |
 | updated_at         |  datetime | not null                       |
+* index on `id`
+* index on `date`
+* index on `user_id` (references `user`)
 
 #### **`comments`**
 | Column Name        | Data Type | Details                        |
