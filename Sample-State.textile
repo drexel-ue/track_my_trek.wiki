@@ -1,6 +1,26 @@
 <pre><code>
 const state = {
     entities: {
+        users: {
+            1: {
+                id: 20978,
+                username: 'Alexander Hamilton',
+                email: 'it_happens@the_room.com',
+                profilPicUrl: '/app/assets/profile_pics/ldnldknlknslknsl',
+                routes: [
+                    932, 40392, 4827, 98, 2
+                ],
+                workouts: [
+                    947, 709, 364, 709
+                ],
+                comments: [
+                    3782, 2937, 3, 394
+                ],
+                friends: [
+                    1, 2, 3, 4, 5, 6, 7, 89, 8,
+                ],
+            }
+        },
         routes: {
             1: {
                 id: 1,
@@ -52,7 +72,7 @@ const state = {
         routeLoading: true,
         workoutLoading: false,
         profilePicLoading: true,
-        gpsLoading:true,
+        gpsLoading: true,
     },
     errors: {
         auth: [
