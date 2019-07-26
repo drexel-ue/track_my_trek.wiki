@@ -22,9 +22,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ActivityFeed`
 * `/my_home/qs_dashboard`
   * `QsDashboard`
-* `/routes`
-  * `RouteIndex`
-* `/routes/find`
+* `/treks`
+  * `TrekIndex`
+    * `TrekIndexItem`
+* `/treks/find`
   * `RouteFindForm`
 * `/routes/create`
   * `RouteCreateForm`
