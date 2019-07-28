@@ -26,27 +26,30 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `TrekIndex`
     * `TrekIndexItem`
 * `/treks/find`
-  * `RouteFindForm`
-* `/routes/create`
-  * `RouteCreateForm`
+  * `TrekFindForm`
+* `/treks/create`
+  * `TrekCreateForm`
 * `/workouts`
   * `WorkoutsIndex`
+    * `WorkoutIndexItem`
 * `/workouts/create`
   * `WorkoutCreateForm`
 * `/workouts/import`
   * `WorkoutImportForm`
 * `/goals`
   * `GoalsIndex`
+    * `GoalIndexItem`
 * `/goals/create`
   * `GoalForm`
 * `/friends`
   * `FriendsIndex`
+    * `FriendIndexItem`
 * `/friends/find`
   * `FriendFindForm`
 * `/friends/invite`
   * `FriendInviteOptions`
 * `/profile/:userId`
-  * `UserIndex`
+  * `UserShow`
 * `/account/settings`
   * `EmailPasswordUpdateForm`
 * `/account/my_profile`
@@ -61,3 +64,4 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ConnectedAccountsForm`
 * `/devices`
   * `DevicesIndex`
+    * `DeviceIndexItem`
