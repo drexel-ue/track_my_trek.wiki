@@ -69,3 +69,13 @@
 * index on `id`
 * index on `date`
 * index on `user_id` (references `user`)
+
+#### **`friendings`**
+| Column Name | Data Type | Details                        |
+|-------------|:---------:|--------------------------------|
+| id          |  integer  | not null, primary key, indexed |
+| user_a      |  integer  | not null, indexed              |
+| user_b      |  integer  | not null, indexed              |
+* index on `id`
+* index on `user_a` (references `user`)
+* index on `user_b` (references `user`)
