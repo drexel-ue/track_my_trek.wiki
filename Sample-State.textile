@@ -75,7 +75,7 @@ const state = {
         gpsLoading: true,
     },
     errors: {
-        auth: [
+        session: [
             'access denied',
             'cops are in route',
         ],
